@@ -1,0 +1,9 @@
+# --- 内部資料（公開しない） ---
+# GitHub リポジトリは Public のため、外部に見せない資料はここで除外する。
+docs/
+.agents/
+AI-agent-seminar.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
